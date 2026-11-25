@@ -68,7 +68,8 @@ Example of a basic `settings.json`:
     "editThisPageRootUrl": false,
     "imgBgColorLightMode": "transparent",
     "imgBgColorDarkMode": "transparent",
-    "productionUrl": "",
+    "productionUrl": "/",
+    "developmentUrl": "/",
     "ogImageUrlForEachTag": {}
 }
 ```
@@ -103,5 +104,6 @@ Parameter | Type | Description | Page override
 `editThisPageRootUrl` | String or <var>false</var> | Sets the git root directory project’s URL to enable [edit this page link](/content/configuration/edit-this-page.md) | no
 `imgBgColorLightMode` | CSS color string | Sets the [default background color](/content/configuration/default-image-background-color.md) for `<img>` tags on light mode | no
 `imgBgColorDarkMode` | CSS color string | Sets the [default background color](/content/configuration/default-image-background-color.md) for `<img>` tags on dark mode | no
-`productionUrl` | String | Sets the [production URL](/content/configuration/production-url.md) that defines the root URL of your project | no
+`productionUrl` | String | Optional. Active when the build is in production environment, this setting allows to define an absolute URL for every link produced by Eleventy instead of root slash `/`. It defines the parameters `baseHref` of the [htmlBase plugin](https://www.11ty.dev/docs/plugins/html-base/) | no
+`developmentUrl` | String | Optional. Active when the build is not in production environment, this setting allows to define an absolute URL for every link produced by Eleventy instead of root slash `/`. It defines the parameters `baseHref` of the [htmlBase plugin](https://www.11ty.dev/docs/plugins/html-base/) | no
 `ogImageUrlForEachTag` | Object | Assign a custom [Open Graph Image](/content/configuration/open-graph-image.md#tag-pages) to any tag. This allows to get custom Open Graph images on tag pages (like /tags/my-tag) instead of default Open Graph image. | no

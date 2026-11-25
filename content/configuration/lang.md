@@ -21,6 +21,7 @@ Here is the list of available languages for the version {{ libdocUtils.version }
 * `en` English  - default language.
 * `fr` French.
 * `it` Italian.
+* `ru` Russian.
 
 Example of `settings.json` file with french language set:
 
