@@ -20,5 +20,6 @@
     "imgBgColorDarkMode": "white",
     "ogImageUrlForEachTag": {
         "changelog": "https://og-image.vercel.app/**11ty%20LibDoc%20Change%20Log**.png?theme=dark&md=1&fontFamily=source-sans-pro&fontSize=100px"
-    }
+    },
+    "productionUrl": "https://eleventy-libdoc.netlify.app"
 }
